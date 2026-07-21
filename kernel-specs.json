@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "name": "NUKA",
+    "description": "Minimal Kernel",
+    "maintainer": "Gabriel Plasencia Gregorio elbron643@gmail.com",
+    "repository": "git@repo/mi-kernel.git"
+  },
+  "version": {
+    "semver": "v0.3.7",
+    "build_id": "20260721.001"
+  },
+  "build": {
+    "date": "2026-07-21",
+    "time": "22:57:00",
+    "timestamp": "2026-07-21T22:57:00Z",
+    "compiler": "gcc version 13.3.0 ",
+    "assembler": "NASM version 2.16.01",
+    "host_os": "Ubuntu 24.04 LTS",
+    "target_arch": "x86_32",
+    "cross_compile": "i686-elf-",
+    "host_kernel": "6.17.0-40-generic",
+    "build_user": "elbron",
+    "ci_job": ""
+  },
+  "config": {
+    "kernel_config": ".kconfig/config.h",
+    "extra_cflags": "-O2",
+    "modules": true,
+    "initramfs": false
+  },
+  "artifacts": {
+    "kernel_image": "ELF 64_86 (Uncompressed)",
+    "modules_dir": "uniso/*",
+    "size_limit_bytes": "400 KiloBytes aprox"
+  },
+
+  "tests": {
+    "unit_tests": false,
+    "integration_tests": true,
+    "smoke": true
+  },
+  "signing": {
+    "sign_kernel": false,
+    "signing_key": ""
+  }
+}
